@@ -1,0 +1,5 @@
+flask==3.0.0
+requests==2.31.0
+dnspython==2.4.2
+python-whois==0.9.4
+gunicorn==21.2.0
